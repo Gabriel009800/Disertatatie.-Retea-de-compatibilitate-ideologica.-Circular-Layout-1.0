@@ -1,0 +1,1 @@
+# Disertatatie.-Retea-de-compatibilitate-ideologica.-Circular-Layout-1.0
